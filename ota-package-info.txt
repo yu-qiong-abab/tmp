@@ -1,0 +1,698 @@
+﻿Activity Resolver Table:
+  Non-Data Actions:
+      com.oplus.otaui.action.enterprise.entry:
+        b66fa9f com.oplus.ota/com.oplus.otaui.enterprise.ui.EnterpriseEntryActivity filter 12f57ec
+          Action: "com.oplus.otaui.action.enterprise.entry"
+          Category: "android.intent.category.DEFAULT"
+      oplus.intent.action.Ota_Feature_Select:
+        ae9fda7 com.oplus.ota/com.oplus.otaui.activity.OtaFeatureSelectActivity filter 7141254
+          Action: "oplus.intent.action.Ota_Feature_Select"
+          Category: "android.intent.category.DEFAULT"
+      com.oplus.otaui.action.enterprise.packageinfo:
+        a7a87b5 com.oplus.ota/com.oplus.otaui.enterprise.ui.PackageInfoActivity filter 6831e4a
+          Action: "com.oplus.otaui.action.enterprise.packageinfo"
+          Category: "android.intent.category.DEFAULT"
+      oplus.intent.action.START_OTA_QUESTIONNAIRE:
+        618ea31 com.oplus.ota/com.oplus.otaui.questionnaire.QuestionnaireEntryActivity filter 2dcd516
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+      android.intent.action.MAIN:
+        4c863a8 com.oplus.ota/com.oplus.otaui.activity.EntryActivity filter 39fcec1
+          Action: "android.intent.action.MAIN"
+          Action: "com.android.settings.MANUFACTURER_APPLICATION_SETTING"
+          Category: "android.intent.category.DEFAULT"
+      oplus.intent.action.START_OTA_INSTALL_CHECK:
+        6eeda9a com.oplus.ota/com.oplus.otaui.activity.OtaInstallCheckActivity filter 76a2fcb
+          Action: "oplus.intent.action.START_OTA_INSTALL_CHECK"
+      com.oplus.ota.MAIN:
+        4c863a8 com.oplus.ota/com.oplus.otaui.activity.EntryActivity filter 6500666
+          Action: "com.oplus.ota.MAIN"
+          Category: "android.intent.category.DEFAULT"
+      com.android.settings.MANUFACTURER_APPLICATION_SETTING:
+        4c863a8 com.oplus.ota/com.oplus.otaui.activity.EntryActivity filter 39fcec1
+          Action: "android.intent.action.MAIN"
+          Action: "com.android.settings.MANUFACTURER_APPLICATION_SETTING"
+          Category: "android.intent.category.DEFAULT"
+      com.oplus.otaui.action.enterprise.download:
+        4aa1bb com.oplus.ota/com.oplus.otaui.enterprise.ui.EnterpriseDownloadActivity filter eb006d8
+          Action: "com.oplus.otaui.action.enterprise.download"
+          Category: "android.intent.category.DEFAULT"
+      oplus.intent.action.ota_appointment:
+        21995fd com.oplus.ota/com.oplus.otaui.activity.AppointmentActivity filter f4622f2
+          Action: "oplus.intent.action.ota_appointment"
+          Category: "android.intent.category.DEFAULT"
+      oplus.intent.action.Contributors_List:
+        56e94f9 com.oplus.ota/com.oplus.otaui.activity.ContributorsListActivity filter 30f7c3e
+          Action: "oplus.intent.action.Contributors_List"
+          Category: "android.intent.category.DEFAULT"
+      oplus.intent.action.ota_upgradeinvite:
+        8aecd43 com.oplus.ota/com.oplus.otaui.activity.UpgradeInviteActivity filter 9c9ffc0
+          Action: "oplus.intent.action.ota_upgradeinvite"
+          Category: "android.intent.category.DEFAULT"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      oplus.intent.action.ACTION_INSTALL_TONIGHT:
+        5f79e97 com.oplus.ota/.strategy.StrategyReceiver filter c8ab884
+          Action: "oplus.intent.action.BOOT_COMPLETED"
+          Action: "oplus.intent.action.OTA_SHOW_WARNING_DIALOG"
+          Action: "oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG"
+          Action: "oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS"
+          Action: "oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT"
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+          Action: "android.intent.action.LOCALE_CHANGED"
+          Action: "oplus.intent.action.ACTION_CANCEL_NOTIFY"
+          Action: "oplus.intent.action.ACTION_INSTALL_TONIGHT"
+          Action: "com.coloros.bootreg"
+      oplus.intent.action.OTA_SHOW_WARNING_DIALOG:
+        5f79e97 com.oplus.ota/.strategy.StrategyReceiver filter c8ab884
+          Action: "oplus.intent.action.BOOT_COMPLETED"
+          Action: "oplus.intent.action.OTA_SHOW_WARNING_DIALOG"
+          Action: "oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG"
+          Action: "oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS"
+          Action: "oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT"
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+          Action: "android.intent.action.LOCALE_CHANGED"
+          Action: "oplus.intent.action.ACTION_CANCEL_NOTIFY"
+          Action: "oplus.intent.action.ACTION_INSTALL_TONIGHT"
+          Action: "com.coloros.bootreg"
+      oplus.intent.action.START_OTA_QUESTIONNAIRE:
+        5f79e97 com.oplus.ota/.strategy.StrategyReceiver filter c8ab884
+          Action: "oplus.intent.action.BOOT_COMPLETED"
+          Action: "oplus.intent.action.OTA_SHOW_WARNING_DIALOG"
+          Action: "oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG"
+          Action: "oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS"
+          Action: "oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT"
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+          Action: "android.intent.action.LOCALE_CHANGED"
+          Action: "oplus.intent.action.ACTION_CANCEL_NOTIFY"
+          Action: "oplus.intent.action.ACTION_INSTALL_TONIGHT"
+          Action: "com.coloros.bootreg"
+      com.coloros.bootreg:
+        5f79e97 com.oplus.ota/.strategy.StrategyReceiver filter c8ab884
+          Action: "oplus.intent.action.BOOT_COMPLETED"
+          Action: "oplus.intent.action.OTA_SHOW_WARNING_DIALOG"
+          Action: "oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG"
+          Action: "oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS"
+          Action: "oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT"
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+          Action: "android.intent.action.LOCALE_CHANGED"
+          Action: "oplus.intent.action.ACTION_CANCEL_NOTIFY"
+          Action: "oplus.intent.action.ACTION_INSTALL_TONIGHT"
+          Action: "com.coloros.bootreg"
+      oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS:
+        5f79e97 com.oplus.ota/.strategy.StrategyReceiver filter c8ab884
+          Action: "oplus.intent.action.BOOT_COMPLETED"
+          Action: "oplus.intent.action.OTA_SHOW_WARNING_DIALOG"
+          Action: "oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG"
+          Action: "oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS"
+          Action: "oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT"
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+          Action: "android.intent.action.LOCALE_CHANGED"
+          Action: "oplus.intent.action.ACTION_CANCEL_NOTIFY"
+          Action: "oplus.intent.action.ACTION_INSTALL_TONIGHT"
+          Action: "com.coloros.bootreg"
+      android.intent.action.LOCALE_CHANGED:
+        5f79e97 com.oplus.ota/.strategy.StrategyReceiver filter c8ab884
+          Action: "oplus.intent.action.BOOT_COMPLETED"
+          Action: "oplus.intent.action.OTA_SHOW_WARNING_DIALOG"
+          Action: "oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG"
+          Action: "oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS"
+          Action: "oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT"
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+          Action: "android.intent.action.LOCALE_CHANGED"
+          Action: "oplus.intent.action.ACTION_CANCEL_NOTIFY"
+          Action: "oplus.intent.action.ACTION_INSTALL_TONIGHT"
+          Action: "com.coloros.bootreg"
+      oplus.intent.action.BOOT_COMPLETED:
+        5f79e97 com.oplus.ota/.strategy.StrategyReceiver filter c8ab884
+          Action: "oplus.intent.action.BOOT_COMPLETED"
+          Action: "oplus.intent.action.OTA_SHOW_WARNING_DIALOG"
+          Action: "oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG"
+          Action: "oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS"
+          Action: "oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT"
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+          Action: "android.intent.action.LOCALE_CHANGED"
+          Action: "oplus.intent.action.ACTION_CANCEL_NOTIFY"
+          Action: "oplus.intent.action.ACTION_INSTALL_TONIGHT"
+          Action: "com.coloros.bootreg"
+      oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT:
+        5f79e97 com.oplus.ota/.strategy.StrategyReceiver filter c8ab884
+          Action: "oplus.intent.action.BOOT_COMPLETED"
+          Action: "oplus.intent.action.OTA_SHOW_WARNING_DIALOG"
+          Action: "oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG"
+          Action: "oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS"
+          Action: "oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT"
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+          Action: "android.intent.action.LOCALE_CHANGED"
+          Action: "oplus.intent.action.ACTION_CANCEL_NOTIFY"
+          Action: "oplus.intent.action.ACTION_INSTALL_TONIGHT"
+          Action: "com.coloros.bootreg"
+      oplus.intent.action.UPGRADE_INVITE_START_UPDATE:
+        560f86d com.oplus.ota/.strategy.UpgradeInviteReceiver filter 7492ca2
+          Action: "oplus.intent.action.UPGRADE_INVITE_START_UPDATE"
+      oplus.intent.action.ACTION_CANCEL_NOTIFY:
+        5f79e97 com.oplus.ota/.strategy.StrategyReceiver filter c8ab884
+          Action: "oplus.intent.action.BOOT_COMPLETED"
+          Action: "oplus.intent.action.OTA_SHOW_WARNING_DIALOG"
+          Action: "oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG"
+          Action: "oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS"
+          Action: "oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT"
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+          Action: "android.intent.action.LOCALE_CHANGED"
+          Action: "oplus.intent.action.ACTION_CANCEL_NOTIFY"
+          Action: "oplus.intent.action.ACTION_INSTALL_TONIGHT"
+          Action: "com.coloros.bootreg"
+      oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG:
+        5f79e97 com.oplus.ota/.strategy.StrategyReceiver filter c8ab884
+          Action: "oplus.intent.action.BOOT_COMPLETED"
+          Action: "oplus.intent.action.OTA_SHOW_WARNING_DIALOG"
+          Action: "oplus.intent.action.OTA_SHOW_DOWNLOAD_DIALOG"
+          Action: "oplus.intent.action.ACTION_OTA_RECRUIT_SUCCESS"
+          Action: "oplus.intent.action.OTA_DELAY_NOTIFY_REBOOT"
+          Action: "oplus.intent.action.START_OTA_QUESTIONNAIRE"
+          Action: "android.intent.action.LOCALE_CHANGED"
+          Action: "oplus.intent.action.ACTION_CANCEL_NOTIFY"
+          Action: "oplus.intent.action.ACTION_INSTALL_TONIGHT"
+          Action: "com.coloros.bootreg"
+
+Service Resolver Table:
+  Non-Data Actions:
+      oplus.intent.ota.enterprise.DOWNLOAD:
+        1dc825 com.oplus.ota/.enterprise.EnterpriseOTAService filter 147adfa permission com.oplus.permission.safe.UPDATE
+          Action: "oplus.intent.ota.enterprise.DOWNLOAD"
+          Action: "oplus.intent.ota.enterprise.REPORT_INSTALL_RESULT"
+          Action: "oplus.intent.ota.enterprise.CHECK_UPDATE_DI"
+      oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      oplus.intent.ota.enterprise.CHECK_UPDATE_DI:
+        1dc825 com.oplus.ota/.enterprise.EnterpriseOTAService filter 147adfa permission com.oplus.permission.safe.UPDATE
+          Action: "oplus.intent.ota.enterprise.DOWNLOAD"
+          Action: "oplus.intent.ota.enterprise.REPORT_INSTALL_RESULT"
+          Action: "oplus.intent.ota.enterprise.CHECK_UPDATE_DI"
+      oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      com.heytap.br.service:
+        be36fab com.oplus.ota/.backuprestore.OtaBRPluginService filter 51ed608 permission com.oplus.permission.safe.BACKUP
+          Action: "com.heytap.br.service"
+          Category: "android.intent.category.default"
+      oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      oplus.intent.action.UPDATE_FINISH_REFRESH_UI:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      oplus.intent.ota.STATE_TRACKER_ACTION:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      com.heytap.mcs.action.RECEIVE_MCS_MESSAGE:
+        5a1ae69 com.oplus.ota/.push.OtaPushService filter 73170ee permission com.heytap.mcs.permission.SEND_PUSH_MESSAGE
+          Action: "com.heytap.mcs.action.RECEIVE_MCS_MESSAGE"
+          Action: "com.oplus.mcs.action.RECEIVE_MCS_MESSAGE"
+      com.oplus.mcs.action.RECEIVE_MCS_MESSAGE:
+        5a1ae69 com.oplus.ota/.push.OtaPushService filter 73170ee permission com.heytap.mcs.permission.SEND_PUSH_MESSAGE
+          Action: "com.heytap.mcs.action.RECEIVE_MCS_MESSAGE"
+          Action: "com.oplus.mcs.action.RECEIVE_MCS_MESSAGE"
+      oplus.intent.ota.CHECK_NEW_VERSION_UPDATE:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      oplus.intent.action.OTA_COMPABILITY_SEARCH:
+        689c98f com.oplus.ota/.compatibility.CompatibilityService filter 7ae941c
+          Action: "oplus.intent.action.OTA_COMPABILITY_SEARCH"
+      oplus.intent.action.OTA_AUTO_DOWNLOAD:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      oplus.intent.action.OTA_DELAY_AUTO_INSTALL:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+      oplus.intent.ota.enterprise.REPORT_INSTALL_RESULT:
+        1dc825 com.oplus.ota/.enterprise.EnterpriseOTAService filter 147adfa permission com.oplus.permission.safe.UPDATE
+          Action: "oplus.intent.ota.enterprise.DOWNLOAD"
+          Action: "oplus.intent.ota.enterprise.REPORT_INSTALL_RESULT"
+          Action: "oplus.intent.ota.enterprise.CHECK_UPDATE_DI"
+      oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD:
+        d0d8d33 com.oplus.ota/.service.OTAService filter 83cd8f0 permission oplus.permission.OPLUS_COMPONENT_SAFE
+          Action: "oplus.intent.ota.CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_DELAY_AUTO_INSTALL"
+          Action: "oplus.intent.action.OTA_CLEAR_DATA_QUERY_AGAIN"
+          Action: "oplus.intent.action.OTA_AUTO_DOWNLOAD"
+          Action: "oplus.intent.ota.STATE_TRACKER_ACTION"
+          Action: "oplus.intent.action.OTA_KILL_SELF_WHEN_IDLE"
+          Action: "oplus.intent.ota.PUSH_CHECK_NEW_VERSION_UPDATE"
+          Action: "oplus.intent.action.OTA_PUSH_AUTO_DOWNLOAD"
+          Action: "oplus.intent.action.OTA_REPORT_DOWNLOAD_RESULT"
+          Action: "oplus.intent.action.DELETE_OTA_ITEM_BECAUSE_OF_APPOINTMENT"
+          Action: "oplus.intent.action.OTA_DISABLE_SYSTEM_UPDATE"
+          Action: "oplus.intent.action.OTA_CHECK_QUESTIONNAIRE_ENABLED"
+          Action: "oplus.intent.action.UPDATE_FINISH_REFRESH_UI"
+
+Domain verification status:
+
+Registered ContentProviders:
+  com.oplus.ota/.util.OTAEnhancedSwitchProvider:
+    Provider{3dca1c2 com.oplus.ota/.util.OTAEnhancedSwitchProvider}
+  com.oplus.ota/com.oplus.epona.internal.EponaProvider:
+    Provider{c462bd3 com.oplus.ota/com.oplus.epona.internal.EponaProvider}
+  com.oplus.ota/.enterprise.db.EnterpriseContentProvider:
+    Provider{36d2310 com.oplus.ota/.enterprise.db.EnterpriseContentProvider}
+  com.oplus.ota/com.oplus.tingle.ipc.internal.TingleProvider:
+    Provider{486fe09 com.oplus.ota/com.oplus.tingle.ipc.internal.TingleProvider}
+  com.oplus.ota/.db.OTAProvider:
+    Provider{2d7180e com.oplus.ota/.db.OTAProvider}
+  com.oplus.ota/.db.OTAExportUiProvider:
+    Provider{7bdb22f com.oplus.ota/.db.OTAExportUiProvider}
+
+ContentProvider Authorities:
+  [com.oplus.ota]:
+    Provider{2d7180e com.oplus.ota/.db.OTAProvider}
+      applicationInfo=ApplicationInfo{769603c com.oplus.ota}
+  [com.oplus.ota.oplus.epona]:
+    Provider{c462bd3 com.oplus.ota/com.oplus.epona.internal.EponaProvider}
+      applicationInfo=ApplicationInfo{d9871c5 com.oplus.ota}
+  [com.oplus.ota.enhanced_switch_provider]:
+    Provider{3dca1c2 com.oplus.ota/.util.OTAEnhancedSwitchProvider}
+      applicationInfo=ApplicationInfo{ff0a71a com.oplus.ota}
+  [com.oplus.ota.tingle]:
+    Provider{486fe09 com.oplus.ota/com.oplus.tingle.ipc.internal.TingleProvider}
+      applicationInfo=ApplicationInfo{47d424b com.oplus.ota}
+  [com.oplus.ota.enterprise]:
+    Provider{36d2310 com.oplus.ota/.enterprise.db.EnterpriseContentProvider}
+      applicationInfo=ApplicationInfo{48a4428 com.oplus.ota}
+  [com.oplus.otaexport]:
+    Provider{7bdb22f com.oplus.ota/.db.OTAExportUiProvider}
+      applicationInfo=ApplicationInfo{e936541 com.oplus.ota}
+
+Key Set Manager:
+  [com.oplus.ota]
+      Signing KeySets: 86
+
+Packages:
+  Package [com.oplus.ota] (ee21ae6):
+    userId=10327
+    pkg=Package{587c1a1 com.oplus.ota}
+    codePath=/system_ext/app/OTA
+    resourcePath=/system_ext/app/OTA
+    legacyNativeLibraryDir=/system_ext/app/OTA/lib
+    extractNativeLibs=false
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=9031 minSdk=28 targetSdk=31
+    minExtensionVersions=[]
+    versionName=3.15.31
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=3
+    applicationInfo=PackageImpl{587c1a1 com.oplus.ota}
+    flags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_UNRESIZEABLE ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE SYSTEM_EXT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    dataDir=/data/user/0/com.oplus.ota
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      com.qualcomm.qcrilhook
+      qti-telephony-utils
+      org.apache.http.legacy
+    usesLibraryFiles:
+      /system/framework/org.apache.http.legacy.jar
+    timeStamp=2026-04-21 11:35:55
+    firstInstallTime=2022-02-10 00:17:49
+    lastUpdateTime=2026-04-21 11:35:55
+    signatures=PackageSignatures{e5bb827 version:3, signatures:[17e1e36b], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    requested permissions:
+      com.oplus.ota.read.db
+      com.oplus.ota.write.db
+      android.permission.INTERNET
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.WAKE_LOCK
+      android.permission.REBOOT
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.BATTERY_STATS
+      android.permission.BLUETOOTH
+      android.permission.ACCESS_CACHE_FILESYSTEM
+      android.permission.RECOVERY
+      android.permission.WRITE_SETTINGS
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.MANAGE_USERS
+      android.permission.INTERACT_ACROSS_USERS_FULL
+      oplus.permission.OPLUS_COMPONENT_SAFE
+      android.permission.REMOVE_TASKS
+      com.oplus.permission.safe.SECURITY
+      android.permission.WRITE_SECURE_SETTINGS
+      com.heytap.mcs.permission.SEND_PUSH_MESSAGE
+      com.oplus.permission.safe.UPDATE
+      android.permission.READ_PRIVILEGED_PHONE_STATE
+      android.permission.QUERY_ALL_PACKAGES
+      com.qualcomm.permission.USE_QCRIL_MSG_TUNNEL
+      android.permission.REAL_GET_TASKS
+      com.oplus.permission.safe.SETTINGS
+      android.permission.SCHEDULE_EXACT_ALARM
+      android.permission.ACCESS_KEYGUARD_SECURE_STORAGE
+      android.permission.USE_BIOMETRIC
+      android.permission.USE_BIOMETRIC_INTERNAL
+      android.permission.MANAGE_BIOMETRIC
+      com.oplus.permission.safe.APP_MANAGER
+      com.oppo.permission.safe.SECURITY
+      com.oppo.permission.safe.UPDATE
+      com.oppo.permission.safe.APP_MANAGER
+      oppo.permission.OPPO_COMPONENT_SAFE
+      com.oppo.permission.safe.SETTINGS
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      android.permission.ACCESS_CACHE_FILESYSTEM: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      android.permission.RECOVERY: granted=true
+      com.heytap.mcs.permission.SEND_PUSH_MESSAGE: granted=true
+      oplus.permission.OPLUS_COMPONENT_SAFE: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      com.oplus.permission.safe.UPDATE: granted=true
+      com.oppo.permission.safe.APP_MANAGER: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      com.oplus.permission.safe.APP_MANAGER: granted=true
+      android.permission.REMOVE_TASKS: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      com.oppo.permission.safe.SECURITY: granted=true
+      android.permission.USE_BIOMETRIC_INTERNAL: granted=true
+      android.permission.ACCESS_KEYGUARD_SECURE_STORAGE: granted=true
+      com.oplus.permission.safe.SECURITY: granted=true
+      android.permission.MANAGE_BIOMETRIC: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      com.oppo.permission.safe.SETTINGS: granted=true
+      com.oplus.permission.safe.SETTINGS: granted=true
+      android.permission.REBOOT: granted=true
+      android.permission.SCHEDULE_EXACT_ALARM: granted=true
+      com.oppo.permission.safe.UPDATE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.USE_BIOMETRIC: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      oppo.permission.OPPO_COMPONENT_SAFE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=3572 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 ofs=0 pdm=false instant=false virtual=false
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+        /product/overlay/OneHandedModeGestural/OneHandedModeGesturalOverlay.apk
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+        /product/overlay/OneHandedModeGestural/OneHandedModeGesturalOverlay.apk
+      gids=[2001, 2988, 2989, 3002, 3003]
+      runtime permissions:
+    User 10: ceDataInode=688487 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 ofs=0 pdm=false instant=false virtual=false
+      gids=[2001, 2988, 2989, 3002, 3003]
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  forceQueryable:
+    com.oplus.ota
+  queries via package name:
+  queries via intent:
+  queryable via interaction:
+    User 0:
+      [com.oplus.postmanservice,com.oplus.onetrace,android,com.oplus.engineermode,com.oplus.healthservice,com.android.wallpaperbackup,com.oplus.sau,com.trustonic.teeservice,com.oplus.engineercamera,com.android.settings,com.oplus.battery,com.mediatek.location.lppe.main,com.oplus.notificationmanager,com.oplus.appplatform,com.oplus.sauhelper,com.oplus.crashbox,com.oplus.atlas,com.mediatek,com.heytap.mcs,com.oplus.obrain,com.oplus.securitypermission,com.android.keychain,com.wapi.wapicertmanager,com.oplus.vdc,com.oplus.subsys,com.oplus.wirelesssettings,com.oplus.safecenter,com.oplus.exsystemservice,com.android.localtransport,com.oplus.engineernetwork,com.oplus.powermonitor,com.oplus.wifibackuprestore,com.android.providers.settings,com.android.server.telecom,com.oplus.qualityprotect,com.android.location.fused,com.android.inputdevices,com.fido.fido2client,com.oplus.trafficmonitor,com.tencent.soter.soterserver,com.oplus.lfeh,oplus,com.android.dynsystem,com.oplus.logkit,com.oplus.customize.coreapp,com.oplus.athena]:
+        com.oplus.ota
+      com.baidu.input_oppo:
+        com.oplus.ota
+      [com.google.android.gms,com.google.android.gsf]:
+        com.oplus.ota
+      com.google.android.webview:
+        com.oplus.ota
+      com.oplus.statistics.rom:
+        com.oplus.ota
+      com.google.android.documentsui:
+        com.oplus.ota
+      com.heytap.openid:
+        com.oplus.ota
+      com.oplus.romupdate:
+        com.oplus.ota
+      com.oplus.ota:
+        [com.oplus.postmanservice,com.oplus.onetrace,android,com.oplus.engineermode,com.oplus.healthservice,com.android.wallpaperbackup,com.oplus.sau,com.trustonic.teeservice,com.oplus.engineercamera,com.android.settings,com.oplus.battery,com.mediatek.location.lppe.main,com.oplus.notificationmanager,com.oplus.appplatform,com.oplus.sauhelper,com.oplus.crashbox,com.oplus.atlas,com.mediatek,com.heytap.mcs,com.oplus.obrain,com.oplus.securitypermission,com.android.keychain,com.wapi.wapicertmanager,com.oplus.vdc,com.oplus.subsys,com.oplus.wirelesssettings,com.oplus.safecenter,com.oplus.exsystemservice,com.android.localtransport,com.oplus.engineernetwork,com.oplus.powermonitor,com.oplus.wifibackuprestore,com.android.providers.settings,com.android.server.telecom,com.oplus.qualityprotect,com.android.location.fused,com.android.inputdevices,com.fido.fido2client,com.oplus.trafficmonitor,com.tencent.soter.soterserver,com.oplus.lfeh,oplus,com.android.dynsystem,com.oplus.logkit,com.oplus.customize.coreapp,com.oplus.athena]
+        com.google.android.webview
+    User 10:
+  queryable via uses-library:
+
+Package Changes:
+  Sequence number=171
+  User 0:
+    seq=1, package=com.android.bluetooth
+    seq=6, package=com.google.android.gms
+    seq=9, package=com.heytap.pictorial
+    seq=10, package=com.heytap.htms
+    seq=12, package=com.coloros.securityguard
+    seq=15, package=com.finshell.wallet
+    seq=16, package=com.heytap.yoli
+    seq=19, package=com.microsoft.emmx
+    seq=25, package=com.google.android.gm
+    seq=35, package=com.heytap.quicksearchbox
+    seq=42, package=com.color.otaassistant
+    seq=50, package=com.coloros.backuprestore
+    seq=56, package=com.oplus.melody
+    seq=59, package=com.aliyun.tongyi
+    seq=60, package=com.larus.nova
+    seq=61, package=com.xd.arcaea.tapcn
+    seq=62, package=com.coloros.phonemanager
+    seq=64, package=com.oplus.dmp
+    seq=67, package=com.google.android.ext.services
+    seq=157, package=com.oppo.community
+    seq=159, package=com.coloros.securepay
+    seq=165, package=com.baidu.wenku
+    seq=168, package=com.openai.chatgpt
+    seq=170, package=com.tailscale.ipn
+  User 10:
+    seq=9, package=com.heytap.pictorial
+    seq=10, package=com.heytap.htms
+    seq=15, package=com.finshell.wallet
+    seq=16, package=com.heytap.yoli
+    seq=35, package=com.heytap.quicksearchbox
+    seq=42, package=com.color.otaassistant
+    seq=46, package=com.coloros.backuprestore
+    seq=56, package=com.oplus.melody
+
+
+Dexopt state:
+  [com.oplus.ota]
+    path: /system_ext/app/OTA/OTA.apk
+      arm64: [status=verify] [reason=vdex]
+
+
+Compiler stats:
+  [com.oplus.ota]
+     OTA.apk - 2144
+
+APEX session state:
+
+Active APEX packages:
+
+
+Inactive APEX packages:
+
+
+Factory APEX packages:
+
+
+Snapshot statistics
+   Unrecorded-hits: 43260  Cork-level: 0
+   Summary stats               TotBlds     TotUsed     TotCork     BigBlds    ShortLvd     TotTime     MaxTime
+          0:31         now           0           0           0           0           0           0           0
+          1:31        0:31           0           0           0           0           0           0           0
+          2:31        1:31           0           0           0           0           0           0           0
+          3:31        2:31           0           0           0           0           0           0           0
+          4:31        3:31           0           0           0           0           0           0           0
+          5:31        4:31           0           0           0           0           0           0           0
+          6:31        5:31           0           0           0           0           0           0           0
+          7:31        6:31           0           0           0           0           0           0           0
+          8:31        7:31           0           0           0           0           0           0           0
+          9:31        8:31           0           0           0           0           0           0           0
+      14:09:43         now        1506     5462830         890          44         187        3790         150
+
+   Build times                  <= 1ms      <= 2ms      <= 5ms     <= 10ms     <= 20ms     <= 50ms    <= 100ms     > 100ms
+          0:31         now           0           0           0           0           0           0           0           0
+          1:31        0:31           0           0           0           0           0           0           0           0
+          2:31        1:31           0           0           0           0           0           0           0           0
+          3:31        2:31           0           0           0           0           0           0           0           0
+          4:31        3:31           0           0           0           0           0           0           0           0
+          5:31        4:31           0           0           0           0           0           0           0           0
+          6:31        5:31           0           0           0           0           0           0           0           0
+          7:31        6:31           0           0           0           0           0           0           0           0
+          8:31        7:31           0           0           0           0           0           0           0           0
+          9:31        8:31           0           0           0           0           0           0           0           0
+      14:09:43         now         913         307         200          48          23          12           2           1
+
+   Use counters                   <= 1        <= 2        <= 5       <= 10       <= 20       <= 50      <= 100       > 100
+          0:31         now           0           0           0           0           0           0           0           0
+          1:31        0:31           0           0           0           0           0           0           0           0
+          2:31        1:31           0           0           0           0           0           0           0           0
+          3:31        2:31           0           0           0           0           0           0           0           0
+          4:31        3:31           0           0           0           0           0           0           0           0
+          5:31        4:31           0           0           0           0           0           0           0           0
+          6:31        5:31           0           0           0           0           0           0           0           0
+          7:31        6:31           0           0           0           0           0           0           0           0
+          8:31        7:31           0           0           0           0           0           0           0           0
+          9:31        8:31           0           0           0           0           0           0           0           0
+      14:09:43         now         112          12          62          53          65         108         133         960
